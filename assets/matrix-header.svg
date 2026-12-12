@@ -1,43 +1,200 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
   <title id="title">Sanjeev Singh — Building Systems. Exploring Possibilities.</title>
-  <desc id="desc">A Matrix-inspired field of falling green binary code behind an engineering-focused personal profile title.</desc>
+  <desc id="desc">An animated field of cloud, DevOps, DevSecOps, platform engineering and AI terminology falling behind the profile title.</desc>
   <defs>
-    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#00ff72" stop-opacity="0"/>
-      <stop offset=".35" stop-color="#00ff72" stop-opacity=".9"/>
-      <stop offset="1" stop-color="#00ff72" stop-opacity="0"/>
+    <linearGradient id="background" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#020805"/>
+      <stop offset=".52" stop-color="#04120a"/>
+      <stop offset="1" stop-color="#020805"/>
     </linearGradient>
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
+    <filter id="greenGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.1" result="blur"/>
       <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
-    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#03150b" stop-opacity=".94"/>
-      <stop offset="1" stop-color="#020805" stop-opacity=".88"/>
+    <filter id="titleGlow" x="-30%" y="-60%" width="160%" height="220%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="edgeFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#020805" stop-opacity=".22"/>
+      <stop offset=".2" stop-color="#020805" stop-opacity="0"/>
+      <stop offset=".8" stop-color="#020805" stop-opacity="0"/>
+      <stop offset="1" stop-color="#020805" stop-opacity=".28"/>
     </linearGradient>
   </defs>
-  <rect width="1200" height="320" fill="#020604"/>
-  <g font-family="monospace" font-size="19" font-weight="700" fill="#16ff78" filter="url(#glow)">
-    <g opacity=".62"><text x="22" y="0">1<tspan x="22" dy="23">0</tspan><tspan x="22" dy="23">1</tspan><tspan x="22" dy="23">0</tspan><tspan x="22" dy="23">0</tspan><tspan x="22" dy="23">1</tspan><tspan x="22" dy="23">1</tspan><tspan x="22" dy="23">0</tspan><tspan x="22" dy="23">1</tspan><tspan x="22" dy="23">0</tspan><tspan x="22" dy="23">1</tspan><tspan x="22" dy="23">0</tspan><tspan x="22" dy="23">0</tspan><tspan x="22" dy="23">1</tspan><tspan x="22" dy="23">1</tspan><tspan x="22" dy="23">0</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-340;0,340" dur="8s" begin="-1s" repeatCount="indefinite"/></g>
-    <g opacity=".42"><text x="78" y="0">0<tspan x="78" dy="23">1</tspan><tspan x="78" dy="23">1</tspan><tspan x="78" dy="23">0</tspan><tspan x="78" dy="23">1</tspan><tspan x="78" dy="23">0</tspan><tspan x="78" dy="23">0</tspan><tspan x="78" dy="23">1</tspan><tspan x="78" dy="23">1</tspan><tspan x="78" dy="23">0</tspan><tspan x="78" dy="23">1</tspan><tspan x="78" dy="23">0</tspan><tspan x="78" dy="23">1</tspan><tspan x="78" dy="23">1</tspan><tspan x="78" dy="23">0</tspan><tspan x="78" dy="23">0</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-360;0,360" dur="10s" begin="-5s" repeatCount="indefinite"/></g>
-    <g opacity=".55"><text x="137" y="0">1<tspan x="137" dy="23">1</tspan><tspan x="137" dy="23">0</tspan><tspan x="137" dy="23">1</tspan><tspan x="137" dy="23">0</tspan><tspan x="137" dy="23">1</tspan><tspan x="137" dy="23">1</tspan><tspan x="137" dy="23">0</tspan><tspan x="137" dy="23">0</tspan><tspan x="137" dy="23">1</tspan><tspan x="137" dy="23">0</tspan><tspan x="137" dy="23">0</tspan><tspan x="137" dy="23">1</tspan><tspan x="137" dy="23">1</tspan><tspan x="137" dy="23">0</tspan><tspan x="137" dy="23">1</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-350;0,350" dur="7s" begin="-3s" repeatCount="indefinite"/></g>
-    <g opacity=".38"><text x="198" y="0">0<tspan x="198" dy="23">0</tspan><tspan x="198" dy="23">1</tspan><tspan x="198" dy="23">1</tspan><tspan x="198" dy="23">0</tspan><tspan x="198" dy="23">1</tspan><tspan x="198" dy="23">0</tspan><tspan x="198" dy="23">1</tspan><tspan x="198" dy="23">1</tspan><tspan x="198" dy="23">0</tspan><tspan x="198" dy="23">0</tspan><tspan x="198" dy="23">1</tspan><tspan x="198" dy="23">0</tspan><tspan x="198" dy="23">1</tspan><tspan x="198" dy="23">1</tspan><tspan x="198" dy="23">0</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-330;0,350" dur="9s" begin="-6s" repeatCount="indefinite"/></g>
-    <g opacity=".62"><text x="267" y="0">1<tspan x="267" dy="23">0</tspan><tspan x="267" dy="23">0</tspan><tspan x="267" dy="23">1</tspan><tspan x="267" dy="23">1</tspan><tspan x="267" dy="23">0</tspan><tspan x="267" dy="23">1</tspan><tspan x="267" dy="23">0</tspan><tspan x="267" dy="23">0</tspan><tspan x="267" dy="23">1</tspan><tspan x="267" dy="23">1</tspan><tspan x="267" dy="23">0</tspan><tspan x="267" dy="23">1</tspan><tspan x="267" dy="23">0</tspan><tspan x="267" dy="23">1</tspan><tspan x="267" dy="23">0</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-360;0,360" dur="8.5s" begin="-2s" repeatCount="indefinite"/></g>
-    <g opacity=".4"><text x="338" y="0">0<tspan x="338" dy="23">1</tspan><tspan x="338" dy="23">0</tspan><tspan x="338" dy="23">1</tspan><tspan x="338" dy="23">1</tspan><tspan x="338" dy="23">0</tspan><tspan x="338" dy="23">0</tspan><tspan x="338" dy="23">1</tspan><tspan x="338" dy="23">0</tspan><tspan x="338" dy="23">1</tspan><tspan x="338" dy="23">1</tspan><tspan x="338" dy="23">0</tspan><tspan x="338" dy="23">1</tspan><tspan x="338" dy="23">0</tspan><tspan x="338" dy="23">0</tspan><tspan x="338" dy="23">1</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-340;0,360" dur="11s" begin="-7s" repeatCount="indefinite"/></g>
-    <g opacity=".5"><text x="408" y="0">1<tspan x="408" dy="23">1</tspan><tspan x="408" dy="23">0</tspan><tspan x="408" dy="23">0</tspan><tspan x="408" dy="23">1</tspan><tspan x="408" dy="23">0</tspan><tspan x="408" dy="23">1</tspan><tspan x="408" dy="23">1</tspan><tspan x="408" dy="23">0</tspan><tspan x="408" dy="23">1</tspan><tspan x="408" dy="23">0</tspan><tspan x="408" dy="23">0</tspan><tspan x="408" dy="23">1</tspan><tspan x="408" dy="23">1</tspan><tspan x="408" dy="23">0</tspan><tspan x="408" dy="23">1</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-350;0,360" dur="7.5s" begin="-4s" repeatCount="indefinite"/></g>
-    <g opacity=".5"><text x="492" y="0">0<tspan x="492" dy="23">1</tspan><tspan x="492" dy="23">1</tspan><tspan x="492" dy="23">0</tspan><tspan x="492" dy="23">1</tspan><tspan x="492" dy="23">0</tspan><tspan x="492" dy="23">0</tspan><tspan x="492" dy="23">1</tspan><tspan x="492" dy="23">1</tspan><tspan x="492" dy="23">0</tspan><tspan x="492" dy="23">1</tspan><tspan x="492" dy="23">0</tspan><tspan x="492" dy="23">1</tspan><tspan x="492" dy="23">0</tspan><tspan x="492" dy="23">1</tspan><tspan x="492" dy="23">0</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-360;0,350" dur="9.5s" begin="-6s" repeatCount="indefinite"/></g>
-    <g opacity=".44"><text x="573" y="0">1<tspan x="573" dy="23">0</tspan><tspan x="573" dy="23">1</tspan><tspan x="573" dy="23">0</tspan><tspan x="573" dy="23">0</tspan><tspan x="573" dy="23">1</tspan><tspan x="573" dy="23">1</tspan><tspan x="573" dy="23">0</tspan><tspan x="573" dy="23">1</tspan><tspan x="573" dy="23">0</tspan><tspan x="573" dy="23">1</tspan><tspan x="573" dy="23">0</tspan><tspan x="573" dy="23">0</tspan><tspan x="573" dy="23">1</tspan><tspan x="573" dy="23">1</tspan><tspan x="573" dy="23">0</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-340;0,350" dur="8s" begin="-2.5s" repeatCount="indefinite"/></g>
-    <g opacity=".65"><text x="658" y="0">0<tspan x="658" dy="23">1</tspan><tspan x="658" dy="23">0</tspan><tspan x="658" dy="23">1</tspan><tspan x="658" dy="23">1</tspan><tspan x="658" dy="23">0</tspan><tspan x="658" dy="23">1</tspan><tspan x="658" dy="23">0</tspan><tspan x="658" dy="23">0</tspan><tspan x="658" dy="23">1</tspan><tspan x="658" dy="23">1</tspan><tspan x="658" dy="23">0</tspan><tspan x="658" dy="23">1</tspan><tspan x="658" dy="23">0</tspan><tspan x="658" dy="23">1</tspan><tspan x="658" dy="23">0</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-360;0,360" dur="10s" begin="-5s" repeatCount="indefinite"/></g>
-    <g opacity=".48"><text x="750" y="0">1<tspan x="750" dy="23">0</tspan><tspan x="750" dy="23">0</tspan><tspan x="750" dy="23">1</tspan><tspan x="750" dy="23">0</tspan><tspan x="750" dy="23">1</tspan><tspan x="750" dy="23">1</tspan><tspan x="750" dy="23">0</tspan><tspan x="750" dy="23">1</tspan><tspan x="750" dy="23">0</tspan><tspan x="750" dy="23">1</tspan><tspan x="750" dy="23">0</tspan><tspan x="750" dy="23">0</tspan><tspan x="750" dy="23">1</tspan><tspan x="750" dy="23">1</tspan><tspan x="750" dy="23">0</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-340;0,350" dur="7s" begin="-3.5s" repeatCount="indefinite"/></g>
-    <g opacity=".42"><text x="842" y="0">0<tspan x="842" dy="23">0</tspan><tspan x="842" dy="23">1</tspan><tspan x="842" dy="23">1</tspan><tspan x="842" dy="23">0</tspan><tspan x="842" dy="23">1</tspan><tspan x="842" dy="23">0</tspan><tspan x="842" dy="23">1</tspan><tspan x="842" dy="23">1</tspan><tspan x="842" dy="23">0</tspan><tspan x="842" dy="23">0</tspan><tspan x="842" dy="23">1</tspan><tspan x="842" dy="23">0</tspan><tspan x="842" dy="23">1</tspan><tspan x="842" dy="23">1</tspan><tspan x="842" dy="23">0</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-360;0,360" dur="9s" begin="-7s" repeatCount="indefinite"/></g>
-    <g opacity=".58"><text x="924" y="0">1<tspan x="924" dy="23">1</tspan><tspan x="924" dy="23">0</tspan><tspan x="924" dy="23">1</tspan><tspan x="924" dy="23">0</tspan><tspan x="924" dy="23">1</tspan><tspan x="924" dy="23">1</tspan><tspan x="924" dy="23">0</tspan><tspan x="924" dy="23">0</tspan><tspan x="924" dy="23">1</tspan><tspan x="924" dy="23">0</tspan><tspan x="924" dy="23">0</tspan><tspan x="924" dy="23">1</tspan><tspan x="924" dy="23">1</tspan><tspan x="924" dy="23">0</tspan><tspan x="924" dy="23">1</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-350;0,350" dur="8s" begin="-1s" repeatCount="indefinite"/></g>
-    <g opacity=".4"><text x="1010" y="0">0<tspan x="1010" dy="23">1</tspan><tspan x="1010" dy="23">0</tspan><tspan x="1010" dy="23">1</tspan><tspan x="1010" dy="23">1</tspan><tspan x="1010" dy="23">0</tspan><tspan x="1010" dy="23">0</tspan><tspan x="1010" dy="23">1</tspan><tspan x="1010" dy="23">0</tspan><tspan x="1010" dy="23">1</tspan><tspan x="1010" dy="23">1</tspan><tspan x="1010" dy="23">0</tspan><tspan x="1010" dy="23">1</tspan><tspan x="1010" dy="23">0</tspan><tspan x="1010" dy="23">0</tspan><tspan x="1010" dy="23">1</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-340;0,360" dur="11s" begin="-4s" repeatCount="indefinite"/></g>
-    <g opacity=".63"><text x="1092" y="0">1<tspan x="1092" dy="23">0</tspan><tspan x="1092" dy="23">1</tspan><tspan x="1092" dy="23">0</tspan><tspan x="1092" dy="23">0</tspan><tspan x="1092" dy="23">1</tspan><tspan x="1092" dy="23">1</tspan><tspan x="1092" dy="23">0</tspan><tspan x="1092" dy="23">1</tspan><tspan x="1092" dy="23">0</tspan><tspan x="1092" dy="23">1</tspan><tspan x="1092" dy="23">0</tspan><tspan x="1092" dy="23">0</tspan><tspan x="1092" dy="23">1</tspan><tspan x="1092" dy="23">1</tspan><tspan x="1092" dy="23">0</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-360;0,350" dur="7.5s" begin="-5s" repeatCount="indefinite"/></g>
-    <g opacity=".38"><text x="1172" y="0">0<tspan x="1172" dy="23">1</tspan><tspan x="1172" dy="23">1</tspan><tspan x="1172" dy="23">0</tspan><tspan x="1172" dy="23">1</tspan><tspan x="1172" dy="23">0</tspan><tspan x="1172" dy="23">0</tspan><tspan x="1172" dy="23">1</tspan><tspan x="1172" dy="23">1</tspan><tspan x="1172" dy="23">0</tspan><tspan x="1172" dy="23">1</tspan><tspan x="1172" dy="23">0</tspan><tspan x="1172" dy="23">1</tspan><tspan x="1172" dy="23">1</tspan><tspan x="1172" dy="23">0</tspan><tspan x="1172" dy="23">0</tspan></text><animateTransform attributeName="transform" type="translate" values="0,-340;0,360" dur="10.5s" begin="-8s" repeatCount="indefinite"/></g>
+  <rect width="1200" height="320" fill="url(#background)"/>
+  <g font-family="SFMono-Regular,Consolas,monospace" font-size="13" font-weight="700"
+     letter-spacing="1.1" filter="url(#greenGlow)">
+    
+  <g transform="translate(12,0)" opacity="0.52">
+    <text x="0" y="0" fill="#39f58b">DEVOPS</text>
+      <text x="0" y="112" fill="#8affb5">DEVSECOPS</text>
+      <text x="0" y="224" fill="#22d36f">PLATFORM</text>
+      <text x="0" y="336" fill="#b4ffd0">ENGINEERING</text>
+      <text x="0" y="448" fill="#39f58b">AUTOMATION</text>
+      <text x="0" y="560" fill="#8affb5">GITOPS</text>
+    <text x="0" y="-672" fill="#39f58b">DEVOPS</text>
+      <text x="0" y="-560" fill="#8affb5">DEVSECOPS</text>
+      <text x="0" y="-448" fill="#22d36f">PLATFORM</text>
+      <text x="0" y="-336" fill="#b4ffd0">ENGINEERING</text>
+      <text x="0" y="-224" fill="#39f58b">AUTOMATION</text>
+      <text x="0" y="-112" fill="#8affb5">GITOPS</text>
+    <animateTransform attributeName="transform" type="translate" additive="replace"
+      values="12,0;12,672" dur="15s" begin="0s" repeatCount="indefinite"/>
   </g>
-  <rect x="135" y="82" width="930" height="160" rx="12" fill="url(#panel)" stroke="#1eff82" stroke-opacity=".48" stroke-width="1.3"/>
-  <text x="600" y="137" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" letter-spacing="5" fill="#9affc2">SANJEEV SINGH</text>
-  <text x="600" y="183" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="35" font-weight="700" fill="#f3fff7">Building Systems.</text>
-  <text x="600" y="219" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="29" font-weight="600" fill="#39f58b">Exploring Possibilities.</text>
-  <rect x="135" y="82" width="930" height="160" rx="12" fill="none" stroke="#39f58b" stroke-opacity=".18"/>
+  <g transform="translate(131,0)" opacity="0.64">
+    <text x="0" y="0" fill="#8affb5">AZURE</text>
+      <text x="0" y="112" fill="#22d36f">TERRAFORM</text>
+      <text x="0" y="224" fill="#b4ffd0">KUBERNETES</text>
+      <text x="0" y="336" fill="#39f58b">AKS</text>
+      <text x="0" y="448" fill="#8affb5">CLOUD NATIVE</text>
+      <text x="0" y="560" fill="#22d36f">BICEP</text>
+    <text x="0" y="-672" fill="#8affb5">AZURE</text>
+      <text x="0" y="-560" fill="#22d36f">TERRAFORM</text>
+      <text x="0" y="-448" fill="#b4ffd0">KUBERNETES</text>
+      <text x="0" y="-336" fill="#39f58b">AKS</text>
+      <text x="0" y="-224" fill="#8affb5">CLOUD NATIVE</text>
+      <text x="0" y="-112" fill="#22d36f">BICEP</text>
+    <animateTransform attributeName="transform" type="translate" additive="replace"
+      values="131,0;131,672" dur="17.3s" begin="-2.7s" repeatCount="indefinite"/>
+  </g>
+  <g transform="translate(250,0)" opacity="0.76">
+    <text x="0" y="0" fill="#22d36f">AI AGENTS</text>
+      <text x="0" y="112" fill="#b4ffd0">LLM</text>
+      <text x="0" y="224" fill="#39f58b">RAG</text>
+      <text x="0" y="336" fill="#8affb5">MLOPS</text>
+      <text x="0" y="448" fill="#22d36f">AIOPS</text>
+      <text x="0" y="560" fill="#b4ffd0">PROMPT OPS</text>
+    <text x="0" y="-672" fill="#22d36f">AI AGENTS</text>
+      <text x="0" y="-560" fill="#b4ffd0">LLM</text>
+      <text x="0" y="-448" fill="#39f58b">RAG</text>
+      <text x="0" y="-336" fill="#8affb5">MLOPS</text>
+      <text x="0" y="-224" fill="#22d36f">AIOPS</text>
+      <text x="0" y="-112" fill="#b4ffd0">PROMPT OPS</text>
+    <animateTransform attributeName="transform" type="translate" additive="replace"
+      values="250,0;250,672" dur="19.6s" begin="-5.4s" repeatCount="indefinite"/>
+  </g>
+  <g transform="translate(369,0)" opacity="0.52">
+    <text x="0" y="0" fill="#b4ffd0">CI/CD</text>
+      <text x="0" y="112" fill="#39f58b">GITHUB ACTIONS</text>
+      <text x="0" y="224" fill="#8affb5">AZURE DEVOPS</text>
+      <text x="0" y="336" fill="#22d36f">PIPELINES</text>
+      <text x="0" y="448" fill="#b4ffd0">GITFLOW</text>
+      <text x="0" y="560" fill="#39f58b">RELEASES</text>
+    <text x="0" y="-672" fill="#b4ffd0">CI/CD</text>
+      <text x="0" y="-560" fill="#39f58b">GITHUB ACTIONS</text>
+      <text x="0" y="-448" fill="#8affb5">AZURE DEVOPS</text>
+      <text x="0" y="-336" fill="#22d36f">PIPELINES</text>
+      <text x="0" y="-224" fill="#b4ffd0">GITFLOW</text>
+      <text x="0" y="-112" fill="#39f58b">RELEASES</text>
+    <animateTransform attributeName="transform" type="translate" additive="replace"
+      values="369,0;369,672" dur="21.9s" begin="-8.1s" repeatCount="indefinite"/>
+  </g>
+  <g transform="translate(488,0)" opacity="0.64">
+    <text x="0" y="0" fill="#39f58b">ZERO TRUST</text>
+      <text x="0" y="112" fill="#8affb5">OIDC</text>
+      <text x="0" y="224" fill="#22d36f">IAM</text>
+      <text x="0" y="336" fill="#b4ffd0">RBAC</text>
+      <text x="0" y="448" fill="#39f58b">SECRETS</text>
+      <text x="0" y="560" fill="#8affb5">POLICY AS CODE</text>
+    <text x="0" y="-672" fill="#39f58b">ZERO TRUST</text>
+      <text x="0" y="-560" fill="#8affb5">OIDC</text>
+      <text x="0" y="-448" fill="#22d36f">IAM</text>
+      <text x="0" y="-336" fill="#b4ffd0">RBAC</text>
+      <text x="0" y="-224" fill="#39f58b">SECRETS</text>
+      <text x="0" y="-112" fill="#8affb5">POLICY AS CODE</text>
+    <animateTransform attributeName="transform" type="translate" additive="replace"
+      values="488,0;488,672" dur="24.2s" begin="-10.8s" repeatCount="indefinite"/>
+  </g>
+  <g transform="translate(607,0)" opacity="0.76">
+    <text x="0" y="0" fill="#8affb5">OBSERVABILITY</text>
+      <text x="0" y="112" fill="#22d36f">SRE</text>
+      <text x="0" y="224" fill="#b4ffd0">FINOPS</text>
+      <text x="0" y="336" fill="#39f58b">MONITORING</text>
+      <text x="0" y="448" fill="#8affb5">KQL</text>
+      <text x="0" y="560" fill="#22d36f">RELIABILITY</text>
+    <text x="0" y="-672" fill="#8affb5">OBSERVABILITY</text>
+      <text x="0" y="-560" fill="#22d36f">SRE</text>
+      <text x="0" y="-448" fill="#b4ffd0">FINOPS</text>
+      <text x="0" y="-336" fill="#39f58b">MONITORING</text>
+      <text x="0" y="-224" fill="#8affb5">KQL</text>
+      <text x="0" y="-112" fill="#22d36f">RELIABILITY</text>
+    <animateTransform attributeName="transform" type="translate" additive="replace"
+      values="607,0;607,672" dur="15s" begin="-13.5s" repeatCount="indefinite"/>
+  </g>
+  <g transform="translate(726,0)" opacity="0.52">
+    <text x="0" y="0" fill="#22d36f">DOCKER</text>
+      <text x="0" y="112" fill="#b4ffd0">HELM</text>
+      <text x="0" y="224" fill="#39f58b">CONTAINERS</text>
+      <text x="0" y="336" fill="#8affb5">MICROSERVICES</text>
+      <text x="0" y="448" fill="#22d36f">SERVICE MESH</text>
+      <text x="0" y="560" fill="#b4ffd0">DEVEX</text>
+    <text x="0" y="-672" fill="#22d36f">DOCKER</text>
+      <text x="0" y="-560" fill="#b4ffd0">HELM</text>
+      <text x="0" y="-448" fill="#39f58b">CONTAINERS</text>
+      <text x="0" y="-336" fill="#8affb5">MICROSERVICES</text>
+      <text x="0" y="-224" fill="#22d36f">SERVICE MESH</text>
+      <text x="0" y="-112" fill="#b4ffd0">DEVEX</text>
+    <animateTransform attributeName="transform" type="translate" additive="replace"
+      values="726,0;726,672" dur="17.3s" begin="-16.2s" repeatCount="indefinite"/>
+  </g>
+  <g transform="translate(845,0)" opacity="0.64">
+    <text x="0" y="0" fill="#b4ffd0">GENAI</text>
+      <text x="0" y="112" fill="#39f58b">VECTOR DB</text>
+      <text x="0" y="224" fill="#8affb5">EMBEDDINGS</text>
+      <text x="0" y="336" fill="#22d36f">AGENTIC AI</text>
+      <text x="0" y="448" fill="#b4ffd0">LLMOps</text>
+      <text x="0" y="560" fill="#39f58b">INFERENCE</text>
+    <text x="0" y="-672" fill="#b4ffd0">GENAI</text>
+      <text x="0" y="-560" fill="#39f58b">VECTOR DB</text>
+      <text x="0" y="-448" fill="#8affb5">EMBEDDINGS</text>
+      <text x="0" y="-336" fill="#22d36f">AGENTIC AI</text>
+      <text x="0" y="-224" fill="#b4ffd0">LLMOps</text>
+      <text x="0" y="-112" fill="#39f58b">INFERENCE</text>
+    <animateTransform attributeName="transform" type="translate" additive="replace"
+      values="845,0;845,672" dur="19.6s" begin="-18.9s" repeatCount="indefinite"/>
+  </g>
+  <g transform="translate(964,0)" opacity="0.76">
+    <text x="0" y="0" fill="#39f58b">TERRAFORM TEST</text>
+      <text x="0" y="112" fill="#8affb5">CHECKOV</text>
+      <text x="0" y="224" fill="#22d36f">TRIVY</text>
+      <text x="0" y="336" fill="#b4ffd0">SONARQUBE</text>
+      <text x="0" y="448" fill="#39f58b">SUPPLY CHAIN</text>
+      <text x="0" y="560" fill="#8affb5">SAST</text>
+    <text x="0" y="-672" fill="#39f58b">TERRAFORM TEST</text>
+      <text x="0" y="-560" fill="#8affb5">CHECKOV</text>
+      <text x="0" y="-448" fill="#22d36f">TRIVY</text>
+      <text x="0" y="-336" fill="#b4ffd0">SONARQUBE</text>
+      <text x="0" y="-224" fill="#39f58b">SUPPLY CHAIN</text>
+      <text x="0" y="-112" fill="#8affb5">SAST</text>
+    <animateTransform attributeName="transform" type="translate" additive="replace"
+      values="964,0;964,672" dur="21.9s" begin="-21.6s" repeatCount="indefinite"/>
+  </g>
+  <g transform="translate(1083,0)" opacity="0.52">
+    <text x="0" y="0" fill="#8affb5">LANDING ZONES</text>
+      <text x="0" y="112" fill="#22d36f">HUB & SPOKE</text>
+      <text x="0" y="224" fill="#b4ffd0">PRIVATE LINK</text>
+      <text x="0" y="336" fill="#39f58b">KEY VAULT</text>
+      <text x="0" y="448" fill="#8affb5">NETWORKING</text>
+      <text x="0" y="560" fill="#22d36f">GOVERNANCE</text>
+    <text x="0" y="-672" fill="#8affb5">LANDING ZONES</text>
+      <text x="0" y="-560" fill="#22d36f">HUB & SPOKE</text>
+      <text x="0" y="-448" fill="#b4ffd0">PRIVATE LINK</text>
+      <text x="0" y="-336" fill="#39f58b">KEY VAULT</text>
+      <text x="0" y="-224" fill="#8affb5">NETWORKING</text>
+      <text x="0" y="-112" fill="#22d36f">GOVERNANCE</text>
+    <animateTransform attributeName="transform" type="translate" additive="replace"
+      values="1083,0;1083,672" dur="24.2s" begin="-0.1s" repeatCount="indefinite"/>
+  </g>
+  </g>
+  <rect width="1200" height="320" fill="url(#edgeFade)"/>
+  <g text-anchor="middle" font-family="Arial,Helvetica,sans-serif">
+    <text x="600" y="145" font-size="54" font-weight="800" letter-spacing="1.2"
+      fill="#f4fff7" stroke="#020805" stroke-width="8" stroke-linejoin="round" paint-order="stroke"
+      filter="url(#titleGlow)">SANJEEV SINGH</text>
+    <text x="600" y="190" font-size="23" font-weight="650" letter-spacing="1.2"
+      fill="#55f59a" stroke="#020805" stroke-width="6" stroke-linejoin="round" paint-order="stroke">
+      Building Systems. Exploring Possibilities.
+    </text>
+  </g>
 </svg>
