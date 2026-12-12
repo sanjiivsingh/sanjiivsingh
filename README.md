@@ -135,11 +135,39 @@ These are personal builds and technical explorations — projects I use to turn 
 ## <img src="https://img.shields.io/badge/06-ACTIVITY_LOG-0b3d22?style=flat-square" /> Recent traces
 
 <p align="center">
-  <img src="./assets/snake.svg" alt="GitHub contribution graph animation" width="100%" />
+  <strong>⚡ ENGINEERING ACTIVITY CONSOLE</strong><br/>
+  <sub>Contribution rhythm · Consistency · Work in progress</sub>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sanjiivsingh&theme=dark&hide_border=true&background=050B08&ring=39F58B&fire=39F58B&currStreakLabel=39F58B&sideLabels=9CA3AF&currStreakNum=F3FFF7&sideNums=F3FFF7&dates=6B7280" alt="GitHub contribution streak" />
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=sanjiivsingh&bg_color=050b08&color=9ca3af&line=39f58b&point=40c8ff&area=true&area_color=14532d&hide_border=true&custom_title=CONTRIBUTION%20FREQUENCY"
+    alt="GitHub contribution activity graph"
+    width="100%"
+  />
+</p>
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <img
+        src="https://github-readme-stats.vercel.app/api?username=sanjiivsingh&show_icons=true&hide_border=true&bg_color=050b08&title_color=39f58b&icon_color=40c8ff&text_color=d1fae5&rank_icon=github"
+        alt="GitHub contribution and repository statistics"
+        width="100%"
+      />
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <img
+        src="https://github-readme-streak-stats.herokuapp.com/?user=sanjiivsingh&theme=dark&hide_border=true&background=050B08&ring=39F58B&fire=40C8FF&currStreakLabel=39F58B&sideLabels=9CA3AF&currStreakNum=F3FFF7&sideNums=F3FFF7&dates=6B7280"
+        alt="GitHub contribution streak statistics"
+        width="100%"
+      />
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <sub><span style="color:#39f58b">▸</span> KEEP BUILDING &nbsp;·&nbsp; KEEP EXPERIMENTING &nbsp;·&nbsp; KEEP SHIPPING</sub>
 </p>
 
 ---
