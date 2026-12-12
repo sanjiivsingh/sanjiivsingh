@@ -140,7 +140,7 @@ These are personal builds and technical explorations — projects I use to turn 
 </p>
 
 <p align="center">
-  <a href="https://github.com/sanjiivsingh#contributions">
+  <a href="https://github.com/sanjiivsingh">
     <img src="https://img.shields.io/badge/VIEW-GITHUB_CONTRIBUTION_GRAPH-14532D?style=for-the-badge&logo=github&logoColor=39F58B" alt="View GitHub contribution graph" />
   </a>
 </p>
