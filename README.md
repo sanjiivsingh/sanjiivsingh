@@ -140,34 +140,26 @@ These are personal builds and technical explorations — projects I use to turn 
 </p>
 
 <p align="center">
+  <a href="https://github.com/sanjiivsingh">
+    <img src="https://img.shields.io/badge/VIEW-GITHUB_CONTRIBUTION_GRAPH-14532D?style=for-the-badge&logo=github&logoColor=39F58B" alt="View GitHub contribution graph" />
+  </a>
+</p>
+
+<p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=sanjiivsingh&bg_color=050b08&color=9ca3af&line=39f58b&point=40c8ff&area=true&area_color=14532d&hide_border=true&custom_title=CONTRIBUTION%20FREQUENCY"
-    alt="GitHub contribution activity graph"
-    width="100%"
+    src="https://github-readme-stats.vercel.app/api?username=sanjiivsingh&show_icons=true&hide_border=true&bg_color=050b08&title_color=39f58b&icon_color=40c8ff&text_color=d1fae5&rank_icon=github"
+    alt="GitHub profile statistics"
+    width="49%"
+  />
+  <img
+    src="https://github-readme-streak-stats.herokuapp.com/?user=sanjiivsingh&theme=dark&hide_border=true&background=050B08&ring=39F58B&fire=40C8FF&currStreakLabel=39F58B&sideLabels=9CA3AF&currStreakNum=F3FFF7&sideNums=F3FFF7&dates=6B7280"
+    alt="GitHub contribution streak statistics"
+    width="49%"
   />
 </p>
 
-<table>
-  <tr>
-    <td width="50%" align="center" valign="middle">
-      <img
-        src="https://github-readme-stats.vercel.app/api?username=sanjiivsingh&show_icons=true&hide_border=true&bg_color=050b08&title_color=39f58b&icon_color=40c8ff&text_color=d1fae5&rank_icon=github"
-        alt="GitHub contribution and repository statistics"
-        width="100%"
-      />
-    </td>
-    <td width="50%" align="center" valign="middle">
-      <img
-        src="https://github-readme-streak-stats.herokuapp.com/?user=sanjiivsingh&theme=dark&hide_border=true&background=050B08&ring=39F58B&fire=40C8FF&currStreakLabel=39F58B&sideLabels=9CA3AF&currStreakNum=F3FFF7&sideNums=F3FFF7&dates=6B7280"
-        alt="GitHub contribution streak statistics"
-        width="100%"
-      />
-    </td>
-  </tr>
-</table>
-
 <p align="center">
-  <sub><span style="color:#39f58b">▸</span> KEEP BUILDING &nbsp;·&nbsp; KEEP EXPERIMENTING &nbsp;·&nbsp; KEEP SHIPPING</sub>
+  <sub>▸ KEEP BUILDING &nbsp;·&nbsp; KEEP EXPERIMENTING &nbsp;·&nbsp; KEEP SHIPPING</sub>
 </p>
 
 ---
