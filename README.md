@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sanjiivsingh/sanjiivsingh/profile/readme-personality-and-render-fix/assets/matrix-header-v2.svg" alt="Sanjeev Singh — Building Systems. Exploring Possibilities." width="100%" />
+  <img src="https://raw.githubusercontent.com/sanjiivsingh/sanjiivsingh/profile/readme-personality-and-render-fix/assets/matrix-header-v3.svg" alt="Sanjeev Singh — Building Systems. Exploring Possibilities." width="100%" />
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 
 ---
 
-## <img src="https://img.shields.io/badge/01-TRANSMISSION-0b3d22?style=flat-square" /> A little about the signal
+## <img src="https://img.shields.io/badge/01-SIGNAL-0b3d22?style=flat-square" /> A little about the signal
 
 I like getting under the hood of things — understanding how systems connect, where they fail, and how to make them more useful.
 
@@ -22,7 +22,7 @@ I move between **architecture and implementation**: sketch it, build it, test th
 
 This GitHub is my workshop: a collection of things I build, systems I explore, and ideas I want to make real. No single technology defines the work; curiosity does.
 
-## <img src="https://img.shields.io/badge/02-CURRENT_FREQUENCIES-0b3d22?style=flat-square" /> What has my attention
+## <img src="https://img.shields.io/badge/02-INTERESTS-0b3d22?style=flat-square" /> What has my attention
 
 <table>
   <tr>
@@ -51,7 +51,7 @@ This GitHub is my workshop: a collection of things I build, systems I explore, a
 
 ---
 
-## <img src="https://img.shields.io/badge/03-FROM_THE_WORKSHOP-0b3d22?style=flat-square" /> Things taking shape
+## <img src="https://img.shields.io/badge/03-BUILDS-0b3d22?style=flat-square" /> Things taking shape
 
 These are personal builds and technical explorations — projects I use to turn questions into working systems.
 
@@ -109,7 +109,7 @@ These are personal builds and technical explorations — projects I use to turn 
 
 ---
 
-## <img src="https://img.shields.io/badge/04-TOOLS_OF_THE_TRADE-0b3d22?style=flat-square" /> The toolbox
+## <img src="https://img.shields.io/badge/04-TOOLKIT-0b3d22?style=flat-square" /> The toolbox
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=azure,terraform,docker,kubernetes,github,githubactions,python,bash,linux,git,vscode,postgres,ts,js&theme=dark" alt="Technology icons" />
@@ -121,7 +121,7 @@ These are personal builds and technical explorations — projects I use to turn 
   <img src="https://img.shields.io/badge/AI-Ollama%20%7C%20LLMs%20%7C%20RAG-14532D?style=flat-square" alt="AI tools"/>
 </p>
 
-## <img src="https://img.shields.io/badge/05-ENGINEERING_NOTES-0b3d22?style=flat-square" /> A few things I believe
+## <img src="https://img.shields.io/badge/05-PRINCIPLES-0b3d22?style=flat-square" /> A few things I believe
 
 - 🧩 **Compose, don't copy-paste.** Reusable building blocks make systems easier to evolve.
 - 🔐 **Security belongs in the flow.** It should be designed in, tested early, and continuously improved.
@@ -132,7 +132,7 @@ These are personal builds and technical explorations — projects I use to turn 
 
 ---
 
-## <img src="https://img.shields.io/badge/06-ACTIVITY_LOG-0b3d22?style=flat-square" /> Recent traces
+## <img src="https://img.shields.io/badge/06-ACTIVITY-0b3d22?style=flat-square" /> Recent traces
 
 <p align="center">
   <img src="./assets/snake.svg" alt="GitHub contribution graph animation" width="100%" />
