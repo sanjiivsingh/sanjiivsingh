@@ -1,153 +1,141 @@
 <p align="center">
-  <img src="./assets/matrix-header.svg" alt="Sanjeev Singh — Building Systems. Exploring Possibilities." width="100%" />
+  <img src="https://raw.githubusercontent.com/sanjiivsingh/sanjiivsingh/main/assets/matrix-header.svg" alt="Sanjeev Singh — Building Systems. Exploring Possibilities." width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/sanjiivsingh"><img src="https://img.shields.io/badge/GitHub-sanjiivsingh-101810?style=flat-square&logo=github&logoColor=39F58B" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/sanjiivsingh"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:sanjeevsinghred@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-14532D?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/sanjiivsingh"><img src="https://img.shields.io/badge/GitHub-follow-101810?style=for-the-badge&logo=github&logoColor=39F58B" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/sanjiivsingh"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+  <a href="mailto:sanjeevsinghred@gmail.com"><img src="https://img.shields.io/badge/Email-say_hello-14532D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+<p align="center"><strong>Curiosity is the brief. Building is the method.</strong></p>
+
+---
+
+## <img src="https://img.shields.io/badge/01-TRANSMISSION-0b3d22?style=flat-square" /> A little about the signal
+
+I like getting under the hood of things — understanding how systems connect, where they fail, and how to make them more useful.
+
+Sometimes that means designing cloud infrastructure. Sometimes it means writing a Terraform module, building a CLI, automating a repetitive workflow, or experimenting with an AI agent just to see what becomes possible.
+
+I move between **architecture and implementation**: sketch it, build it, test the edges, learn from what breaks, and make the next version better.
+
+This GitHub is my workshop: a collection of things I build, systems I explore, and ideas I want to make real. No single technology defines the work; curiosity does.
+
+## <img src="https://img.shields.io/badge/02-CURRENT_FREQUENCIES-0b3d22?style=flat-square" /> What has my attention
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>☁️ Cloud & infrastructure</h3>
+      Azure · Landing Zones · Terraform · Networking · Identity · Governance
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛡️ Secure engineering</h3>
+      DevSecOps · Zero Trust · OIDC · Policy as Code · Supply-chain security
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚙️ Platform & automation</h3>
+      Platform Engineering · GitOps · CI/CD · Reusable modules · Developer tools
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧠 AI & intelligent systems</h3>
+      AI Agents · LLMs · RAG · MLOps · AIOps · Local AI experiments
+    </td>
+  </tr>
+</table>
+
+> **Current rabbit holes:** architecture-to-Terraform generation, environment orchestration, reusable platform building blocks, AI-assisted engineering workflows, and practical agentic systems.
+
+---
+
+## <img src="https://img.shields.io/badge/03-FROM_THE_WORKSHOP-0b3d22?style=flat-square" /> Things taking shape
+
+These are personal builds and technical explorations — projects I use to turn questions into working systems.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sanjiivsingh/terrafarmer"><img src="./assets/project-terraform-modules.png" width="100%" alt="Terraform and infrastructure project artwork"/></a>
+      <h3>🧩 <a href="https://github.com/sanjiivsingh/terrafarmer">TerraFarmer</a></h3>
+      A visual Azure infrastructure designer exploring how architecture can become a composed Terraform project.
+      <br/><sub>Terraform · Azure · Visual Design · Dependency Resolution</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sanjiivsingh/azure-enterprise-landing-zone-terraform"><img src="./assets/project-hub-spoke.png" width="100%" alt="Azure hub and spoke landing zone"/></a>
+      <h3>☁️ <a href="https://github.com/sanjiivsingh/azure-enterprise-landing-zone-terraform">Azure Enterprise Landing Zone</a></h3>
+      A Terraform reference architecture for hub-and-spoke networking, shared services, routing, and secure cloud foundations.
+      <br/><sub>Azure · CAF · Terraform · Hub & Spoke</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sanjiivsingh/azure-enterprise-ai-landing-zone-terraform"><img src="./assets/project-ai-landing-zone.png" width="100%" alt="Azure enterprise AI landing zone"/></a>
+      <h3>🧠 <a href="https://github.com/sanjiivsingh/azure-enterprise-ai-landing-zone-terraform">Enterprise AI Landing Zone</a></h3>
+      Exploring secure foundations for GenAI workloads with private connectivity, API Management, Azure OpenAI, and centralized secrets.
+      <br/><sub>Azure OpenAI · APIM · AI Search · Private Networking</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sanjiivsingh/azure-aks-devsecops-pipeline"><img src="./assets/project-devsecops.png" width="100%" alt="AKS DevSecOps pipeline"/></a>
+      <h3>🛡️ <a href="https://github.com/sanjiivsingh/azure-aks-devsecops-pipeline">AKS DevSecOps Pipeline</a></h3>
+      A secure delivery workflow connecting infrastructure, containers, scanning, approvals, and Kubernetes deployment.
+      <br/><sub>AKS · Docker · ACR · Trivy · Checkov · CI/CD</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧱 <a href="https://github.com/sanjiivsingh/terraform-azure-resource-modules">Terraform Azure Modules</a></h3>
+      A collection of reusable Azure resource modules designed to become the building blocks of larger environments.
+      <br/><sub>Terraform · AzureRM · Module Design · Testing</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔐 <a href="https://github.com/sanjiivsingh/azure-terraform-bootstrap-oidc">Terraform Bootstrap & OIDC</a></h3>
+      Exploring secure Terraform foundations and federated GitHub Actions authentication without long-lived deployment secrets.
+      <br/><sub>Terraform · GitHub Actions · OIDC · Azure</sub>
+    </td>
+  </tr>
+</table>
+
+### More things on the bench
+
+- 🧭 [Azure Landing Zone Governance](https://github.com/sanjiivsingh/azure-landing-zone-governance) — policy and guardrail experiments.
+- 📡 [Azure Observability Baseline](https://github.com/sanjiivsingh/azure-observability-baseline) — monitoring and operational visibility.
+- 💸 [Azure FinOps Guardrails](https://github.com/sanjiivsingh/azure-finops-guardrails) — cost visibility and governance.
+- 🔄 [Azure DR Runbooks](https://github.com/sanjiivsingh/azure-dr-runbooks) — recovery and continuity practices.
+- 🔒 [Azure Storage Private Link](https://github.com/sanjiivsingh/azure-storage-private-link-terraform) — private endpoints and DNS.
+- 🤖 [Akshvani AI Agent](https://github.com/sanjiivsingh/AI-AGENT-AKSHVANI) — an exploration in agentic AI.
+
+---
+
+## <img src="https://img.shields.io/badge/04-TOOLS_OF_THE_TRADE-0b3d22?style=flat-square" /> The toolbox
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=azure,terraform,docker,kubernetes,github,githubactions,python,bash,linux,git,vscode,postgres,ts,js&theme=dark" alt="Technology icons" />
 </p>
 
 <p align="center">
-  <em>Engineer by curiosity. Builder by habit. Always learning.</em>
+  <img src="https://img.shields.io/badge/DevSecOps-Checkov%20%7C%20tfsec%20%7C%20Trivy%20%7C%20Gitleaks-14532D?style=flat-square" alt="DevSecOps tools"/>
+  <img src="https://img.shields.io/badge/Quality-SonarQube%20%7C%20TFLint-14532D?style=flat-square" alt="Quality tools"/>
+  <img src="https://img.shields.io/badge/AI-Ollama%20%7C%20LLMs%20%7C%20RAG-14532D?style=flat-square" alt="AI tools"/>
 </p>
 
----
+## <img src="https://img.shields.io/badge/05-ENGINEERING_NOTES-0b3d22?style=flat-square" /> A few things I believe
 
-## Hey, I'm Sanjeev 👋
-
-I enjoy understanding how systems fit together and turning ideas into working software, infrastructure, and automation.
-
-A lot of my work starts with a simple question: **Can this be made more useful, secure, repeatable, or easier to operate?**
-
-I like moving between architecture and implementation — sketching a system, building a small working version, testing the edges, documenting what I learn, and improving it. This profile is a record of that process: projects, experiments, reference architectures, and tools I build because I want to understand a problem more deeply.
-
-I’m not trying to fit everything into one technology or job title. The common thread is building thoughtful systems and exploring what can be made possible with technology.
-
-## What I love building
-
-- **Cloud foundations** — landing zones, network architecture, identity, governance, and reliable infrastructure.
-- **Infrastructure tools** — reusable Terraform modules, visual designers, configuration generators, and environment automation.
-- **Secure delivery systems** — CI/CD workflows, infrastructure validation, software supply-chain checks, and identity without long-lived secrets.
-- **Developer tools** — small utilities that remove repetitive work and make complex workflows easier to understand.
-- **AI-powered experiments** — practical uses of LLMs, local models, intelligent automation, and the engineering foundations around AI.
-
-## Things I'm exploring now
-
-- Environment orchestration and architecture-to-Terraform generation.
-- Platform engineering patterns and reusable infrastructure composition.
-- DevSecOps automation, identity federation, and policy as code.
-- AI-assisted developer workflows, MLOps, and practical local-AI experiments.
-
-I learn best by building, testing, breaking things safely, and writing down what I discover.
+- 🧩 **Compose, don't copy-paste.** Reusable building blocks make systems easier to evolve.
+- 🔐 **Security belongs in the flow.** It should be designed in, tested early, and continuously improved.
+- 🔍 **Understand before automating.** Good automation starts with understanding the system and its failure modes.
+- 📈 **Make it observable.** If a system cannot explain what it is doing, it is harder to trust and improve.
+- 🧪 **Experiment with intent.** Small working prototypes often teach more than long theoretical detours.
+- 📚 **Leave a trail.** Document decisions, trade-offs, and lessons so the next iteration starts smarter.
 
 ---
 
-## Selected projects
-
-These are personal projects and technical reference implementations. Each one represents a problem I wanted to explore through code.
-
-### 1. [TerraFarmer — Visual Azure Infrastructure Designer](https://github.com/sanjiivsingh/terrafarmer)
-
-*A visual way to design Azure infrastructure and generate Terraform projects.*
-
-- Drag-and-drop Azure resource designer with editable architecture patterns.
-- Dependency graph and deterministic compiler for reusable `for_each`-based Terraform modules.
-- Generates multi-environment project structures, variable files, and documentation.
-- Includes validation, ZIP export, GitHub publishing, and Azure cost estimation workflows.
-
-### 2. [Azure Enterprise Landing Zone](https://github.com/sanjiivsingh/azure-enterprise-landing-zone-terraform)
-
-*A Terraform reference architecture for a CAF-aligned hub-and-spoke foundation.*
-
-- Hub-and-spoke networking with centralized traffic inspection and spoke connectivity.
-- Azure Firewall, Bastion, routing, and private DNS building blocks.
-- Infrastructure validation and security checks in GitHub Actions.
-
-### 3. [Azure Enterprise AI Landing Zone](https://github.com/sanjiivsingh/azure-enterprise-ai-landing-zone-terraform)
-
-*Exploring secure foundations for enterprise AI workloads on Azure.*
-
-- Azure OpenAI and API Management architecture.
-- Private connectivity, Key Vault integration, and controlled service exposure.
-- Architecture and security considerations documented alongside the Terraform implementation.
-
-### 4. [Azure AKS DevSecOps Pipeline](https://github.com/sanjiivsingh/azure-aks-devsecops-pipeline)
-
-*A reference workflow for building and delivering containerized workloads with security checks.*
-
-- Terraform-based Azure infrastructure, Docker, ACR, and AKS.
-- Automated code, infrastructure, and container security checks.
-- Deployment approvals and Kubernetes network-policy practices.
-
-### 5. [Terraform Azure Resource Modules](https://github.com/sanjiivsingh/terraform-azure-resource-modules)
-
-*A collection of reusable infrastructure building blocks.*
-
-- Independent Terraform modules for common Azure resources.
-- Consistent module interfaces, inputs, outputs, and validation.
-- Designed to be composed into larger environment architectures.
-
-### 6. [Terraform Azure Bootstrap & GitHub OIDC](https://github.com/sanjiivsingh/azure-terraform-bootstrap-oidc)
-
-*Exploring secure Day-0 setup for Terraform and GitHub Actions.*
-
-- Azure remote-state foundation and supporting security configuration.
-- Federated identity for GitHub Actions authentication to Azure.
-- A passwordless alternative to storing long-lived deployment credentials.
-
-### 7. [Azure Landing Zone Governance](https://github.com/sanjiivsingh/azure-landing-zone-governance)
-
-*Policy-as-code experiments for consistent cloud governance.*
-
-- Azure Policy definitions and initiatives.
-- Location, tagging, and storage-security guardrails.
-- Validation workflows for infrastructure changes.
-
-### More experiments
-
-- [Terraform Azure Foundation](https://github.com/sanjiivsingh/terraform-azure-foundation) — modular Azure infrastructure patterns.
-- [Azure Storage Private Link](https://github.com/sanjiivsingh/azure-storage-private-link-terraform) — private endpoints and DNS integration.
-- [Azure Observability Baseline](https://github.com/sanjiivsingh/azure-observability-baseline) — monitoring foundations and KQL-oriented exploration.
-- [Azure FinOps Guardrails](https://github.com/sanjiivsingh/azure-finops-guardrails) — budgets, cost visibility, and infrastructure cost checks.
-- [Azure DR Runbooks](https://github.com/sanjiivsingh/azure-dr-runbooks) — recovery procedures and operational learning.
-
----
-
-## My engineering toolkit
-
-**Cloud & infrastructure**  
-Azure · Terraform · OpenTofu · Azure Policy · Microsoft Entra ID · Key Vault · Networking
-
-**Containers & orchestration**  
-Docker · Kubernetes · AKS · Helm
-
-**Automation & delivery**  
-Git · GitHub Actions · Azure DevOps · Bash · Python · TypeScript
-
-**Security & quality**  
-TFLint · Checkov · tfsec · Trivy · Gitleaks · SonarQube · OWASP ZAP
-
-**AI & experimentation**  
-LLMs · Ollama · Embeddings · AI-assisted workflows · MLOps concepts
-
----
-
-## How I like to work
-
-- **Understand the system before automating it.**
-- **Prefer reusable building blocks over one-off configuration.**
-- **Make security part of the workflow, not a final checkpoint.**
-- **Automate repeatable work and keep the result observable.**
-- **Document decisions, trade-offs, and what the experiments teach.**
-- **Stay curious; tools change, fundamentals travel.**
-
----
-
-## A little GitHub activity
+## <img src="https://img.shields.io/badge/06-ACTIVITY_LOG-0b3d22?style=flat-square" /> Recent traces
 
 <p align="center">
-  <img src="./assets/snake.svg" alt="GitHub contribution activity" width="100%" />
+  <img src="./assets/snake.svg" alt="GitHub contribution graph animation" width="100%" />
 </p>
 
 <p align="center">
@@ -156,14 +144,11 @@ LLMs · Ollama · Embeddings · AI-assisted workflows · MLOps concepts
 
 ---
 
-## Connect
-
-I enjoy thoughtful conversations about engineering ideas, useful tools, architecture, automation, and things worth building.
-
-- [GitHub](https://github.com/sanjiivsingh)
-- [LinkedIn](https://www.linkedin.com/in/sanjiivsingh)
-- [Email](mailto:sanjeevsinghred@gmail.com)
-
 <p align="center">
-  <sub>Keep exploring. Keep building. Keep making things better.</sub>
+  <strong>Have an interesting idea, a tricky engineering problem, or something worth building?</strong><br/>
+  <a href="https://github.com/sanjiivsingh">Explore the repos</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/sanjiivsingh">Find me on LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:sanjeevsinghred@gmail.com">Send a signal</a>
 </p>
+
+<p align="center"><sub>Keep exploring. Keep building. Stay curious. ◉</sub></p>
