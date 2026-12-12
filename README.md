@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/sanjiivsingh/sanjiivsingh/profile/readme-personality-and-render-fix/assets/matrix-header.svg" alt="Sanjeev Singh — Building Systems. Exploring Possibilities." width="100%" />
+  <img src="https://raw.githubusercontent.com/sanjiivsingh/sanjiivsingh/profile/readme-personality-and-render-fix/assets/matrix-header-v2.svg" alt="Sanjeev Singh — Building Systems. Exploring Possibilities." width="100%" />
 </p>
 
 <p align="center">
