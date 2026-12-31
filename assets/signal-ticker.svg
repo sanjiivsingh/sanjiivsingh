@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="54" viewBox="0 0 1200 54" role="img" aria-label="Live engineering signal ticker">
+  <defs>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b3d22"/>
+      <stop offset="50%" stop-color="#39f58b" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#0b3d22"/>
+    </linearGradient>
+    <linearGradient id="scanSweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#39f58b" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#39f58b" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#39f58b" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="52" rx="10" fill="#050b08" stroke="url(#borderGrad)" stroke-width="1.5"/>
+
+  <!-- Subtle scanline sweep -->
+  <rect x="-240" y="2" width="240" height="50" fill="url(#scanSweep)">
+    <animate attributeName="x" values="-240;1200" dur="6s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Corner accents -->
+  <path d="M12 10 L6 10 L6 18 M1188 10 L1194 10 L1194 18 M12 44 L6 44 L6 36 M1188 44 L1194 44 L1194 36" fill="none" stroke="#39f58b" stroke-width="1.5" opacity="0.65"/>
+
+  <!-- Pulsing status LED -->
+  <circle cx="30" cy="27" r="5" fill="#39f58b">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
+    <animate attributeName="r" values="4.5;5.8;4.5" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="45" y="31" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700" fill="#39f58b" letter-spacing="1.2">SYS.SIGNAL</text>
+  <text x="142" y="31" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#1f6f43">│</text>
+
+  <!-- Rotating terminal transmissions -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="600" fill="#d1fae5">
+    <text x="162" y="31" opacity="0">
+      <tspan fill="#40c8ff">&gt;_</tspan> 01 :: AZURE ENTERPRISE LANDING ZONES &amp; HUB-SPOKE NETWORKING
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.22;0.26;1" dur="16s" repeatCount="indefinite"/>
+    </text>
+    <text x="162" y="31" opacity="0">
+      <tspan fill="#40c8ff">&gt;_</tspan> 02 :: TERRAFORM MODULES · OIDC FEDERATION · POLICY AS CODE
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.25;0.29;0.47;0.51;1" dur="16s" repeatCount="indefinite"/>
+    </text>
+    <text x="162" y="31" opacity="0">
+      <tspan fill="#40c8ff">&gt;_</tspan> 03 :: DEVSECOPS PIPELINES · CHECKOV · TRIVY · GITLEAKS
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.50;0.54;0.72;0.76;1" dur="16s" repeatCount="indefinite"/>
+    </text>
+    <text x="162" y="31" opacity="0">
+      <tspan fill="#40c8ff">&gt;_</tspan> 04 :: AGENTIC AI SYSTEMS · AZURE OPENAI · APIM · VECTOR RAG
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.75;0.79;0.96;1" dur="16s" repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <!-- Right side status + blinking cursor -->
+  <text x="1165" y="31" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#40c8ff" letter-spacing="1">ONEPS.IN // ONLINE</text>
+  <rect x="1172" y="19" width="8" height="16" rx="1" fill="#39f58b">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+</svg>
