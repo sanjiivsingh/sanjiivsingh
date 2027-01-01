@@ -34,7 +34,7 @@
   <g font-family="ui-monospace, Menlo, Consolas, monospace">
     <!-- Commits -->
     <text x="30" y="70" font-size="11" fill="#9ca3af">COMMITS (12M)</text>
-    <text x="30" y="92" font-size="22" font-weight="800" fill="#f3fff7">671</text>
+    <text x="30" y="92" font-size="22" font-weight="800" fill="#f3fff7">706</text>
 
     <!-- Public Repos -->
     <text x="260" y="70" font-size="11" fill="#9ca3af">PUBLIC REPOS</text>
